@@ -1,6 +1,6 @@
 # Math Every Day
 
-This is the repo for [Math Every (Other) Day](https://cheesecakeftw.github.io/math/), a website that covers one theorem or mathematical idea per day. It goes from real and complex analysis all the way through ring theory, number theory, linear algebra and Galois theory. Each entry offers a brief overview of the idea and goes over problems and applications.
+This is the repo for [Math Every (Other) Day](https://cheesecakeftw.github.io/math/) which is a a website that covers one theorem or mathematical idea every day. It goes from real and complex analysis all the way to ring theory, number theory, linear algebra and Galois theory. Each entry offers a brief overview of the idea and goes over problems and applications.
 
 This guide isn't a comprehensive reference and is meant only as a quick and fun introduction.
 
